@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+logs/
+models/
+data/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+!data/interim/.gitkeep
+.env
+mlruns/
