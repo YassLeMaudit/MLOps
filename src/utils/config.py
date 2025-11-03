@@ -12,6 +12,8 @@ CLASS_DIRS = {
     "2. Melanoma 15.75k": "melanoma",
     "4. Basal Cell Carcinoma (BCC) 3323": "bcc",
     "6. Benign Keratosis-like Lesions (BKL) 2624": "bkl",
+    "3. Atopic Dermatitis - 1.25k": "ad",    
+    "7. Psoriasis pictures Lichen Planus and related diseases - 2k" : "pso",
 }
 CLASSES = list(CLASS_DIRS.values())
 
